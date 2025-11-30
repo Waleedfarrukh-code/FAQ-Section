@@ -63,3 +63,78 @@ body {
     background-color: #45a049;
 }
 
+@media (max-width: 768px) {
+    .faq-container {
+        padding: 15px;
+    }
+
+    .question {
+        font-size: 1.1rem;
+    }
+
+    .faq-item {
+        padding: 15px;
+    }
+
+    .toggle-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* For mobile phones */
+@media (max-width: 480px) {
+    .faq-container {
+        padding: 10px;
+    }
+
+    .question {
+        font-size: 1rem;
+    }
+
+    .faq-item {
+        padding: 10px;
+    }
+
+    .toggle-btn {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+}@media (max-width: 768px) {
+    .faq-container {
+        padding: 15px;
+    }
+
+    .question {
+        font-size: 1.1rem;
+    }
+
+    .faq-item {
+        padding: 15px;
+    }
+
+    .toggle-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* For mobile phones */
+@media (max-width: 480px) {
+    .faq-container {
+        padding: 10px;
+    }
+
+    .question {
+        font-size: 1rem;
+    }
+
+    .faq-item {
+        padding: 10px;
+    }
+
+    .toggle-btn {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+}
